@@ -299,7 +299,7 @@ function RetirementCalculator() {
     <>
     
     <h1>Tupange Yajayo</h1>
-    <h3>Peak into the future</h3>
+    <h3>Peek into the future</h3>
 
     {/*------------FIREFORM--------------*/}
 

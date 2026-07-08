@@ -83,11 +83,12 @@ h1, h3 {
 .form-result {
   margin: 6px 0;
   padding: 10px 14px;
-  background: #fff;
+  background: var(--mint-light);
   border-left: 4px solid var(--dark-green);
   border-radius: 8px;
   font-size:0.9rem;
   text-align: center;
+  color:var(--text);
 }
 
 .form-result strong {
@@ -127,7 +128,7 @@ h1, h3 {
 
 button {
   background: var(--dark-green);
-  color: #fff;
+  color: var(--mint-light);
   border: none;
   padding: 8px 14px;
   border-radius: 6px;
@@ -147,7 +148,7 @@ button.delete {
 }
 
 button.delete:hover {
-  background: #ff6a55;
+  background: var(--accent);
 }
 
 /* ===========================
@@ -167,8 +168,8 @@ button.delete:hover {
 }
 
 .deficit.negative {
-  background: #ffe8e5;
-  color: var(--accent);
+  background: var(--accent);;
+  color: #fff;
 }
 
 /* ===========================
@@ -235,7 +236,7 @@ button.delete:hover {
   padding: 10px 12px;
   border-radius: 8px;
   border: 1px solid var(--border);
-  background: #fff;
+  background: var(--mint-light);
   font-size: 14px;
   color: var(--text);
 }
@@ -332,7 +333,7 @@ button.delete:hover {
 
 .investment-actions button {
   background: var(--dark-green);
-  color: #fff;
+  color:var(--mint-light);
   padding: 8px 14px;
   border-radius: 6px;
   border: none;
