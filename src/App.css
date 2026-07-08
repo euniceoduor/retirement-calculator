@@ -1,0 +1,382 @@
+/*===========================
+   🌿 Mint & Dark-Green Theme
+=========================== */
+
+:root {
+  --mint: #d8f5e3;
+  --mint-light: #ecfff4;
+  --dark-green: #0f4d3f;
+  --dark-green-light: #146b55;
+  --accent: #ff7f6b;
+  --text: #0a0a0a;
+  --border: #c7e8d6;
+}
+
+/* 🌙 Dark Mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mint: #0f2f28;
+    --mint-light: #1a3f36;
+    --dark-green: #0f4d3f;
+    --dark-green-light: #146b55;
+    --accent: #ff9a85;
+    --text: #f2f2f2;
+    --border: #2f5c4f;
+  }
+}
+
+/* ===========================
+   🌿 Global Layout
+   =========================== */
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: var(--mint-light);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+}
+
+h1, h3 {
+  text-align: center;
+  color: var(--dark-green);
+  margin-top: 10px;
+}
+
+/* ===========================
+   🌿 Main Container
+   =========================== */
+
+.form-container {
+  max-width: 900px;
+  width:100%;
+  margin: 20px auto;
+  background: var(--mint);
+  padding: 20px 25px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* ===========================
+   🌿 Investment Cards
+   =========================== */
+
+.investment-card {
+  background: var(--mint-light);
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  
+}
+
+.investment-card h2 {
+  margin: 5px 0;
+  color: var(--dark-green-light);
+}
+
+/* ===========================
+   🌿 Result Blocks
+   =========================== */
+
+.form-result {
+  margin: 6px 0;
+  padding: 10px 14px;
+  background: #fff;
+  border-left: 4px solid var(--dark-green);
+  border-radius: 8px;
+  font-size:0.9rem;
+  text-align: center;
+}
+
+.form-result strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* ===========================
+   🌿 Currency Groups
+   =========================== */
+
+.currency-group {
+  margin-top: 10px;
+  padding-left: 10px;
+}
+
+.currency-group div {
+  padding: 4px 0;
+}
+
+/* ===========================
+   🌿 FIRE Summary
+   =========================== */
+
+.form-FIRE {
+  margin-top: 20px;
+  padding: 20px;
+  background: var(--mint-light);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  
+}
+
+/* ===========================
+   🌿 Buttons
+   =========================== */
+
+button {
+  background: var(--dark-green);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+button:hover {
+  background: var(--dark-green-light);
+}
+
+button.delete {
+  background: var(--accent);
+}
+
+button.delete:hover {
+  background: #ff6a55;
+}
+
+/* ===========================
+   🌿 Deficit / Surplus
+   =========================== */
+
+.deficit {
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.deficit.positive {
+  background: var(--mint);
+  color: var(--dark-green);
+}
+
+.deficit.negative {
+  background: #ffe8e5;
+  color: var(--accent);
+}
+
+/* ===========================
+   🌿 Extra Info
+   =========================== */
+
+.extra-info {
+  font-size: 12px;
+  color: var(--dark-green-light);
+  margin-top: 6px;
+}
+
+/* ===========================
+   🌿 FIRE Calculator Card
+   =========================== */
+
+.form-container {
+  max-width: 900px;
+  margin: 20px auto;
+  background: var(--mint);
+  padding: 20px 25px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  box-sizing: border-box;
+}
+
+/* The FIRE form itself */
+.form-FIRE {
+  background: var(--mint-light);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+/* ===========================
+   🌿 Form Fields
+   =========================== */
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-align: left;
+  margin-top: 6px;
+  
+}
+
+.form-field label {
+  font-weight: 600;
+  color: var(--dark-green);
+
+}
+
+
+
+.form-field input,
+.form-field select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #fff;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.form-field input:focus,
+.form-field select:focus {
+  outline: none;
+  border-color: var(--dark-green-light);
+  box-shadow: 0 0 0 2px rgba(20, 107, 85, 0.2);
+}
+
+
+/* specific for compounding calc*/
+.form-section .form-field {
+  flex-direction: row;
+}
+
+.form-section .form-field label{
+  width: 40%
+}
+
+.form-section .form-field input,
+.form-section .form-field select{
+  width: 60%
+}
+
+/* ===========================
+   🌿 Submit Button
+   =========================== */
+
+.form-FIRE button[type="submit"] {
+  background: var(--dark-green);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+.form-FIRE button[type="submit"]:hover {
+  background: var(--dark-green-light);
+}
+
+/* ===========================
+   🌿 Investment Card
+   =========================== */
+
+.investment-card {
+  background: var(--mint-light);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Header */
+.investment-header {
+  font-size: 18px;
+  color: var(--dark-green);
+  margin-bottom: 12px;
+}
+
+/* Details section */
+.investment-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.investment-details .label {
+  font-weight: 600;
+  color: var(--dark-green-light);
+  margin-right: 6px;
+}
+
+.future-value {
+  color: var(--dark-green);
+  font-size: 18px;
+}
+
+/* Buttons */
+.investment-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+ 
+}
+
+.investment-actions button {
+  background: var(--dark-green);
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.investment-actions button:hover {
+  background: var(--dark-green-light);
+}
+
+.investment-actions .delete {
+  background: var(--accent);
+}
+
+.investment-actions .delete:hover {
+  background: #ff6a55;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  width:100%;
+  
+}
+
+.summary-row .label {
+  font-weight: 500;
+  color: var(--dark-green-light);
+}
+
+.form-result .label {
+  font-weight: 600;
+  color: var(--dark-green-light);
+}
+
+
+
+.summary-row {
+  width: 100%;
+}
+
+.form-container .button {
+  width: auto;
+  display: inline-block;
+  flex: 0 0 auto;
+}
